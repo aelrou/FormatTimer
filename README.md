@@ -9,7 +9,9 @@ Run it from an elevated prompt. `format.com` requires an administrator.
 Set-ExecutionPolicy RemoteSigned
 Unblock-File -Path "C:\FormatTimer\FormatTimer.ps1"
 & "C:\FormatTimer\FormatTimer.ps1" -V Z -FS NTFS
+```
 
+```
 # cmd
 powershell.exe -File "C:\FormatTimer\FormatTimer.ps1" -V Z -FS NTFS
 ```
