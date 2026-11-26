@@ -1,2 +1,2 @@
 # FormatTimer
-Log the time it takes for run format
+Log the time and write speed of a format
